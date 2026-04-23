@@ -1,0 +1,79 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dou Dou — Entries</title>
+    <link rel="stylesheet" href="entries.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div>
+        <h1>Entry Manager</h1>
+        <p>Добавляйте записи с 3-полосным описанием, медиагалереей и комментариями под каждым медиа.</p>
+      </div>
+      <div class="header-actions">
+        <a href="index.html">← Knowledge Blocks</a>
+        <button id="add-entry" type="button">+ Add Entry</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="entries-wrap" id="entries"></section>
+    </main>
+
+    <template id="entry-template">
+      <article class="entry-card">
+        <div class="entry-top">
+          <label>
+            <span>Title</span>
+            <input type="text" class="entry-title" placeholder="Entry title" />
+          </label>
+          <button type="button" class="danger remove-entry">Remove</button>
+        </div>
+
+        <div class="split-3">
+          <label>
+            <span>Scene Description</span>
+            <textarea class="scene-description" placeholder="Scene details"></textarea>
+          </label>
+          <label>
+            <span>Prompt RU</span>
+            <textarea class="prompt-ru" placeholder="Русский промпт"></textarea>
+          </label>
+          <label>
+            <span>Prompt DE</span>
+            <textarea class="prompt-de" placeholder="Deutscher Prompt"></textarea>
+          </label>
+        </div>
+
+        <div class="media-toolbar">
+          <input type="url" class="new-media-url" placeholder="https://... image/video URL" />
+          <select class="new-media-kind">
+            <option value="image">image</option>
+            <option value="video">video</option>
+          </select>
+          <button type="button" class="add-media">Add media</button>
+        </div>
+
+        <div class="gallery-viewer" tabindex="0">
+          <button type="button" class="nav prev">‹</button>
+          <div class="media-stage"></div>
+          <button type="button" class="nav next">›</button>
+        </div>
+
+        <div class="media-meta">
+          <div class="counter"></div>
+          <button type="button" class="danger remove-media">Remove current media</button>
+        </div>
+
+        <label class="comment-wrap">
+          <span>Comment for current media</span>
+          <textarea class="media-comment" placeholder="Comment directly under this media"></textarea>
+        </label>
+      </article>
+    </template>
+
+    <script src="entries.js" type="module"></script>
+  </body>
+</html>

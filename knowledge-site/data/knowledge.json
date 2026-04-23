@@ -1,0 +1,365 @@
+{
+  "meta": {
+    "title": "Dou Dou Knowledge Manager",
+    "generated": "2026-04-19T18:47:08.717785+00:00",
+    "notes": "Изображения взяты из DOCX (14 файлов). Встроенные рисунки в старых .doc без COM-Export — при необходимости пересохраните DOCX."
+  },
+  "products": [
+    {
+      "id": "dou-docx-core",
+      "titleRu": "Документ «Сценряд дракончик с видео»",
+      "titleDe": "Quelle: Szenenliste Drachenkind (DOCX)",
+      "blocks": [
+        {
+          "id": "dd-dance-order",
+          "titleRu": "Список танцев и сцен (USB / сценоряд)",
+          "titleDe": "Tanz- und Szenenliste",
+          "bodyRu": "• Список танцев USB\n• Марионетки весь\n• Цветок, присесть голова\n• Выбегаем\n• Сам танец на сцене\n• Мрачный танец с веерами весь\n• Танец с веерами\n• Танец за спинами\n• Весёлый танец весь\n• Танец женщин 2 квадрата 4х4 и 4х4\n• Танец Ромы 2 квадрата 4х4 и 4х4\n• Танец с тканями. Весь (первая часть тени)\n• С аккорда. Танец на сцене\n• Вся Насыщенная часть с поворотами\n• Последние повороты и переход на Лей Сяна\n• Быстрый танец для конца. Со всеми предметами.",
+          "bodyDe": "• Marionetten (ganzer Block)\n• Blume, Kopf tiefer, Hocken\n• Herauslaufen\n• Tanz auf der Bühne\n• Düsterer Fächertanz (komplett)\n• Tanz mit Fächern\n• Tanz hinter den Rücken\n• Fröhlicher Tanz (komplett)\n• Tanz der Frauen (zwei Quadrate 4×4)\n• Tanz der Roma (zwei Quadrate 4×4)\n• Tanz mit Stoffen (Schatten, erster Teil)\n• Mit Akkord: Tanz auf der Bühne\n• Gesättigter Teil mit Drehungen\n• Letzte Drehungen und Übergang zu Lei Xiang\n• Schneller Abschlusstanz mit allen Requisiten",
+          "videoRefs": [
+            "https://www.youtube.com/watch?v=pd2bj90Xpt0&list=RDpd2bj90Xpt0&start_radio=1",
+            "https://www.youtube.com/watch?v=gtEROmL0NzQ",
+            "https://www.youtube.com/watch?v=IbcuB-QSdis"
+          ],
+          "images": [
+            {
+              "src": "media/docx/image_01.png",
+              "captionRu": "",
+              "captionDe": ""
+            },
+            {
+              "src": "media/docx/image_02.png",
+              "captionRu": "",
+              "captionDe": ""
+            },
+            {
+              "src": "media/docx/image_03.png",
+              "captionRu": "",
+              "captionDe": ""
+            },
+            {
+              "src": "media/docx/image_04.png",
+              "captionRu": "",
+              "captionDe": ""
+            },
+            {
+              "src": "media/docx/image_05.png",
+              "captionRu": "",
+              "captionDe": ""
+            }
+          ],
+          "promptImage": "Стадия: многофигурный танцевальный спектакль Dou Dou; укажи костюмы, свет и хореографию по пунктам списка; стиль — сказочный китайский фольклор, театральная глубина сцены.",
+          "promptVideo": "Создай раскадровку 16:9 по списку танцев; для каждого номера — 3–5 кадров, движение камеры, реквизит; тон — драматичный, яркий, синхрон с музыкой.",
+          "futureMedia": []
+        },
+        {
+          "id": "dd-video-refs-docx",
+          "titleRu": "Видеореференсы из DOCX",
+          "titleDe": "Videoreferenzen (DOCX)",
+          "bodyRu": "Ссылки на YouTube и китайские гала-номера из исходного документа.",
+          "bodyDe": "YouTube- und Gala-Referenzen aus dem DOCX-Material.",
+          "videoRefs": [
+            "https://www.youtube.com/watch?v=pd2bj90Xpt0&list=RDpd2bj90Xpt0&start_radio=1",
+            "https://www.youtube.com/watch?v=gtEROmL0NzQ",
+            "https://www.youtube.com/watch?v=IbcuB-QSdis"
+          ],
+          "images": [
+            {
+              "src": "media/docx/image_06.png",
+              "captionRu": "",
+              "captionDe": ""
+            },
+            {
+              "src": "media/docx/image_07.png",
+              "captionRu": "",
+              "captionDe": ""
+            },
+            {
+              "src": "media/docx/image_08.png",
+              "captionRu": "",
+              "captionDe": ""
+            }
+          ],
+          "promptImage": "Ключевые визуальные мотивы: весенний гала-шоу, Wing Chun-стилистика, классический сценический танец «Красный камень / 12 красавиц»; уточни яркость костюмов и фона.",
+          "promptVideo": "Монтаж-референс: для каждой ссылки опиши ритм, палитру, масштаб сцены; 20–40 с слов на ролик.",
+          "futureMedia": []
+        },
+        {
+          "id": "dd-kaimin-encyclopedia",
+          "titleRu": "Кайминшоу (开明兽) — справка из DOCX",
+          "titleDe": "Kaiminshou — Kurz-Lexikon (aus DOCX)",
+          "bodyRu": "Божественный страж-зверь горы Куньлунь в древнекитайской мифологии.\n\nЛегендарное мифическое существо в китайской мифологии(Источник:中华子7V)\n\nКайминшоу — это мифическое существо в древнекитайской мифологии, охраняющее гору Куньлунь. Его образ впервые появляется в «Шань Хай Цзин: Хай Нэй Си Цзин», где оно описывается как существо с телом тигра, но с девятью головами, каждая из которых имеет человеческое лицо. Как страж Девяти врат Куньлуня, оно обладает способностью видеть всё сущее и тесно связано с Си Ванму; согласно «Бамбуковым анналам», оно однажды служило её верховым животным. В период Вэй и Цзинь Го Пу в «Шань Хай Цзин Ту Цзань» определил его как «Открытое и ясное небесное животное», подчеркнув его защитную функцию для священной земли Куньлуня. В современной культурной сфере Кайминшоу, как важный представитель классических образов мифических существ из «Шань Хай Цзин», широко используется в сфере онлайн-игр.\n\n«Шань Хай Цзин: Хай Нэй Си Цзин»\n\nдевять голов с человеческими лицами на теле тигра\n\nСогласно записям в «Шань Хай Цзин: Хай Нэй Си Цзин», Кайминшоу обладает уникальными морфологическими чертами: «тело похоже на тигра, но с девятью головами, и все лица человеческие». Его девять голов имеют человеческие лица, в то время как общее телосложение сохраняет форму могучего тигра, достигая огромных размеров примерно в три чжана (около 9 метров) от головы до хвоста. Учёный эпохи Вэй и Цзинь Го Пу в своих комментариях подчеркивал его особый атрибут «обладания сущностью металла», считая, что его образ объединяет в себе тонкие энергии неба и земли, а девять голов соответствуют расположению Девяти врат Куньлуня, воплощая символическое значение строгой охраны.\n\nВ мифологической системе гор Куньлунь Кайминшоу специализировался на охране столицы Небесного императора в земном мире — «Пустоши Куньлуня». Географические характеристики этого священного места были исключительными: его описание как «восемьсот ли в округе и десять тысяч жэней в высоту» делало его божественной областью, недоступной для смертных. Кайминшоу здесь отвечал за проверку всех существ, входящих в божественный мир и покидающих его. «Бамбуковые анналы» дополнительно упоминают его особый статус под управлением Си Ванму. В некоторых мифологических сценах он появляется в качестве благородного верхового животного, демонстрируя тесную связь с верховными божествами.\n\nВ «Шань Хай Цзин: Хай Нэй Си Цзин» описание Кайминшоу содержит чёткое указание на расположение: \"К югу от Куньлуня находится глубокая пропасть глубиной в триста жэней, Кайминшоу телом подобен тигру, имеет девять голов, все с человеческими лицами, стоит лицом на восток на вершине Куньлуня\". Это описание взаимно подтверждается с устройством священной местности Куньлуня, описанным в той же книге, формируя целостную пространственную повествовательную систему. В период Восточной Цзинь Го Пу в своём произведении «Шань Хай Цзин Ту Цзань» дополнительно разъяснил его божественные качества 'устрашающего всех духов', определив его как ключевое божественное животное, охраняющее Куньлунь.\n\nПо состоянию на 2017 год элементы дизайна Кайминшоу проникли в сферу цифровой культуры, став важными культурными символами во многих сетевых играх. В примерах, собранных в специальном проекте «Нашествие мифических зверей Шань Хай», разработчики игр в основном опирались на базовые установки «Шань Хай Цзин», адаптировав Кайминшоу в редкий тип предметов — верховых животных. Однако в большинстве произведений его изначальный Образ подвергался изменениям: например, установку о девяти головах заменяли облачённым в доспехи обликом или добавляли крылья для усиления визуального воздействия. Эта эволюция отражает как потенциал разработки традиционных культурных IP, так и особенности адаптивной трансформации мифических образов в современных медиа.\n\nПо сравнению с другими божественными существами в системе «Шань хай цзин», Кайминшоу имеет чёткое функциональное различие: Лу У (управляет небесными садами) сосредоточен на функциях управления пространством, Тянь У (восьмиголовый бог воды) ведает водными делами, а Кайминшоу специализируется на охране ворот горы Куньлунь. Хотя все трое являются составными существами, Кайминшоу занимает особое место в системе многочисленных божественных существ благодаря своей предельному сочетанию форм — девять голов с человеческими лицами.",
+          "bodyDe": "Mythologische Kreatur aus dem Shanhaijing: tigerartiger Körper, neun menschliche Gesichter; Wächter der neun Tore des Kunlun; Verbindung zu Xi Wangmu; später Spiel- und Popkultur-Tier.",
+          "videoRefs": [],
+          "images": [
+            {
+              "src": "media/docx/image_09.png",
+              "captionRu": "",
+              "captionDe": ""
+            },
+            {
+              "src": "media/docx/image_10.png",
+              "captionRu": "",
+              "captionDe": ""
+            },
+            {
+              "src": "media/docx/image_11.png",
+              "captionRu": "",
+              "captionDe": ""
+            },
+            {
+              "src": "media/docx/image_12.jpeg",
+              "captionRu": "",
+              "captionDe": ""
+            },
+            {
+              "src": "media/docx/image_13.jpeg",
+              "captionRu": "",
+              "captionDe": ""
+            },
+            {
+              "src": "media/docx/image_14.jpeg",
+              "captionRu": "",
+              "captionDe": ""
+            }
+          ],
+          "promptImage": "Кайминшоу: тигр с девятью человеческими головами, священный характер Куньлуня; неон или классическая тушь — выбери один стиль и держись его.",
+          "promptVideo": "Короткий клип: появление стража у врат; камера от подножия к лицам; голос хором или по очереди.",
+          "futureMedia": []
+        }
+      ]
+    },
+    {
+      "id": "kleine-drachen-doc",
+      "titleRu": "«Маленький Дракон Dou Dou» — видео и референсы",
+      "titleDe": "Kleine Drachen Dou Dou — Video & Referenzen",
+      "blocks": [
+        {
+          "id": "kd-ru-decor-brief",
+          "titleRu": "Видеодекорации (русские пометки, первые блоки DOC)",
+          "titleDe": "Video-Dekorationen — russische Kurzbriefings",
+          "bodyRu": "• Видеодекорации для\n• Внутренний дом злой Тётушки\n• картина стабильная\n• Внутренний дом злой Тётушки\n• Бегают и прячутся 4 крысы\n• Внутренний дом ФЕИ\n• Дом с маленькими сияющими огонёчками. Как светлячки\n• Лес дракончика\n• Лес дракончика А\n• Стабильная с движущимися листочками.\n• Справа гора камней высокая\n• (Под неё как буд-то дракончик)\n• Лес дракончика А\n• гора камней чуть сдвинулась. Чуть осыпался.\n• Стабильная с движущимися листочками.\n• Справа гора камней высокая\n• (Под неё дракончик)\n• Лес дракончика А\n• гора камней осыпвается и лежит\n• Стабильная с движущимися листочками.\n• Справа гора камней высокая\n• (Под неё дракончик)\n• Лес дракончика Б\n• Стабильная с движущимися листочками.\n• Справа гора камней лежат\n• лежат\n• Лес –для встречи Лей Сяна и Феи c Pflaumenblüten\n• Пробегающий Олень\n• Улетающий фазан\n• сад перед домом с прудом\n• chinesische Azaleen\n• Может что-то кружиться в воздухе. Даже цветы\n• Салют!\n• сад перед домом с прудом\n• chinesische Azaleen\n• Гора Кунь – Лунь\n• Дерево с грушей шатан волшебной\n• Гора Куньлунь. Повсюду здесь диковинные цветы и деревья, яркие бабочки и цветы. Одним словом – рай на земле. деревья тут – из нефрита и яшмы. А цветы – цветы жемчужные!\n• Стабильно Картина\n• страж горы – тигр с девятью человеческими головами\n• Кайминшоу\n• Он двигается и задаёт вопросы\n• Головы со всех сторон.\n• Но полусмешные\n• Болото. пригорок с травой, похожей на подсолнечник. Кругом пригорка – ярко-зеленая низкая травка здесь трав! Тысячи! И большие цветы на земле с травой хуан\n• Чудовище баран с четырьмя рогами – это опасный тулоу\n• Приближактся. Разговаривает.\n• Хочет съесть.\n• Давится стрелами. Они торчат изо рта.\n• Смешно ускакивает.\n• Волшебные сады небесного императора\n• Картина https://www.youtube.\n• com/watch?v=1gr011_-oXw. Начало\n• Небесный император говорит.\n• Полёты Дракончика\n• Он фиолетовый, длинный на нём в жёлтом Лей Сян\n• Просто красоты в полёте и иногда они в кадре\n• Полёт на гору. Китай\n• Полёт на гору. Китай\n• Полёт на гору. Китай\n• Улёт назад\n• Улёт назад\n• Улёт назад\n• ТОЛЬКО КАРТИНЫ:\n• Внутренний дом злой Тётушки\n• картина стабильная\n• Внутренний дом ФЕИ\n• Дом с маленькими сияющими огонёчками. Как светлячки\n• Лес дракончика\n• Лес дракончика А\n• Стабильная с движущимися листочками.\n• Справа гора камней высокая\n• (Под неё как буд-то дракончик)\n• Лес дракончика Б\n• Стабильная с движущимися листочками.\n• Справа гора камней лежат\n• лежат\n• Лес –для встречи Лей Сяна и Феи c Pflaumenblüten\n• сад перед домом с прудом\n• chinesische Azaleen\n• Гора Кунь – Лунь\n• Дерево с грушей шатан волшебной\n• Гора Куньлунь. Повсюду здесь диковинные цветы и деревья, яркие бабочки и цветы. Одним словом – рай на земле. деревья тут – из нефрита и яшмы. А цветы – цветы жемчужные!\n• Стабильно Картина\n• Болото. пригорок с травой, похожей на подсолнечник.\n• Кругом пригорка – ярко-зеленая низкая травка здесь трав! Тысячи! И большие цветы на земле с травой хуан\n• Волшебные сады небесного императора\n• Картина https://www.youtube.\n• com/watch?v=1gr011_-oXw. Начало\n• ТОЛЬКО ВИДЕО:\n• Внутренний дом злой Тётушки\n• Бегают и прячутся 4 крысы",
+          "bodyDe": "Technische russische Notizen zum gleichen Dokument; für Inszenierung parallel zu den späteren deutschsprachigen Übersetzungen verwenden.",
+          "videoRefs": [
+            "https://www.youtube.com/watch?v=1gr011_-oXw"
+          ],
+          "images": [],
+          "promptImage": "Нарисуй ключевые локации: дом злой тётушки, дом феи, лес дракончика, гора камней, сад с прудом, Куньлунь.",
+          "promptVideo": "LED-Wand oder Projektion: beschriebene Bewegungen (Fall der Steine, Salut, Tanz).",
+          "futureMedia": []
+        },
+        {
+          "id": "kd-screen-1",
+          "titleRu": "5-й образ: страж Кайминшоу и бирна Shatan",
+          "titleDe": "Fünftes Bild: Wächter Kaiminshou & Shatan-Birne",
+          "bodyRu": "В полной русской версии см. первую часть DOC «Kleine Drachen…» — блоки «Видеодекорации». Ниже — немецкий сценарный текст из того же файла.",
+          "bodyDe": "FÜNFTES BILD. DER WÄCHTER DES BERGES (KAIMINSHOU) UND DIE SHATAN-BIRNE\n\nDer Berg Kunlun. Überall wachsen wundersame Blumen und Bäume, überall schwirren leuchtende Schmetterlinge. Mit einem Wort – ein Paradies auf Erden. Im Gebüsch sind die Köpfe von Dou Dou und Lei Xiang zu sehen. Vorsichtig späht Lei Xiang zwischen den Zweigen hervor und blickt voller Bewunderung um sich.\n\nLEI XIANG (begeistert): Also das ist der Berg Kunlun? Was für eine Schönheit! Sieh nur, Dou Dou, die Bäume hier sind aus Jade und Jaspis. Und die Blumen – die Blumen sind aus Perlen!\n\nDOU DOU (sichtlich nervös): Hör zu, wir sind hier nicht zum Sightseeing. Schnapp dir schnell deine Birne und dann verschwinden wir auf der Stelle. Gleich taucht noch der Wächter des Berges auf.\n\nLEI XIANG (besinnt sich): Ach ja ... die Birne. Weißt du zufällig, wo sie hier wächst?\n\nDOU DOU: Siehst du dort den Baum mit den roten Früchten? Das ist er. Die Shatan-Birne.\n\nLEI XIANG: Verstanden. Dann gehe ich jetzt. Kommst du mit, Dou Dou?\n\nDOU DOU: Keinesfalls. Meine Aufgabe habe ich erfüllt – ich habe dich auf den Berg gebracht. Alles Weitere ist deine Sache.\n\nLEI XIANG: Gut. Warte hier auf mich.\n\nLei Xiang schleicht vorsichtig aus dem Gebüsch und nähert sich auf Zehenspitzen dem Birnbaum. Dou Dou verfolgt ihn aufmerksam aus dem Busch. Als Lei Xiang den Baum erreicht hat, sieht er sich noch einmal um und klettert, da niemand in der Nähe ist, hinauf. Oben angekommen pflückt er die Frucht.\n\nLEI XIANG (jubelt): Geschafft! Bravo ich! Bravo, Lei Xiang!\n\nVor lauter Freude vergisst Lei Xiang jede Vorsicht, spricht laut mit sich selbst und merkt nicht, was unten geschieht. Unten aber ist der Wächter des Berges erschienen – ein Tiger mit neun Menschenköpfen. Als er den Dieb erblickt, schleicht er lautlos zum Baum und bleibt stehen. Dou Dou macht hinter dem Busch verzweifelte Zeichen, um Lei Xiang zu warnen, doch dieser bemerkt nichts und beginnt herunterzuklettern, während er vor sich hinredet.\n\nLEI XIANG: Wie sich der alte Jin Yu wundern wird! Dort sitzt er sicher und freut sich. Denkt wohl: Wie geschickt habe ich den Jäger losgeworden. Wo sollte er schon die Shatan-Birne herbekommen? Aber für Lei Xiang ist das kein Problem. Das ist für ihn leichter als leicht ...\n\nIn dem Augenblick, als Lei Xiangs Fuß den Boden berührt, legt sich schwer die Pranke des Wächters auf seine Schulter. Lei Xiang dreht sich langsam um und springt, als er das Ungeheuer sieht, vor Schreck in die Höhe.\n\nLEI XIANG (erschrocken, laut): Ah!!!\n\nWÄCHTER DES BERGES (alle Köpfe sprechen gleichzeitig): Erwischt, Dieb? Jetzt nimm Abschied von deinem Leben!\n\nLEI XIANG (fasst sich und versucht, sich herauszureden): Warte! Warte einen Augenblick!\n\nWÄCHTER DES BERGES (missmutig, alle Köpfe gleichzeitig): Was denn noch?\n\nLEI XIANG: Wenn ich schon sterben muss, möchte ich wenigstens wissen – welche Art von Tod mich erwartet?\n\nWÄCHTER DES BERGES (alle Köpfe gleichzeitig): Ich zerreiße dich in Stücke, das ist alles.\n\nLEI XIANG (erleichtert): Uff ... Und ich hatte schon Angst, du wolltest mich etwa ertränken? Oder vom Berg hinunterwerfen? Oder im Feuer verbrennen?\n\nWÄCHTER DES BERGES (einer der Köpfe): Ertränken – das ist gar nicht schlecht. (Ein anderer Kopf.) Besser verbrennen. (Ein dritter.) Ich würde ihn vom Berg werfen.\n\nLEI XIANG: Nein, nein, nein! Ihr habt doch schon versprochen – zerreißen. Und nichts da mit hängen, aushungern, pfählen, mit Steinen bewerfen oder zu den Schlangen werfen ...\n\nWÄCHTER DES BERGES (ein Kopf): Pfählen wir ihn! Das gefällt mir! (Ein anderer Kopf.) Besser mit Steinen bewerfen. (Noch einer.) Nein, hängen! (Noch einer.) Aushungern! (Noch einer.) Die Sache mit den Schlangen ist gut! (Die Köpfe geraten in Aufregung und versuchen, einander zu übertönen.) Zerreißen! Hängen! Zu den Schlangen werfen! Ertränken! Vom Berg stoßen! Verbrennen! Pfählen! Mit Steinen bewerfen! Aushungern!\n\nWährend die Köpfe sich im Streit anschreien und alles andere vergessen, reißt sich Lei Xiang aus den Pranken des Wächters los und stürzt zu den Büschen, in denen Dou Dou sitzt.\n\nLEI XIANG: Fliegen wir, Dou Dou! Los!\n\nDer Drache steigt mit Lei Xiang hoch in die Luft, und der Wächter des Berges schwingt ihnen machtlos die Fäuste hinterher.",
+          "videoRefs": [],
+          "images": [],
+          "promptImage": "Illustrierte Szene wie beschrieben: Kunlun-Berg, Jadebäume, Perlblumen; Figuren Dou Dou & Lei Xiang; dramatisches Licht.",
+          "promptVideo": "Cinematic sequence following German screenplay beat-by-beat; dialogue as voice-over or subtitles.",
+          "futureMedia": []
+        },
+        {
+          "id": "kd-screen-2",
+          "titleRu": "9-й образ: чудовище Тулоу и трава Хуань",
+          "titleDe": "Neuntes Bild: Tulou-Ungeheuer & Huan-Gras",
+          "bodyRu": "В полной русской версии см. первую часть DOC «Kleine Drachen…» — блоки «Видеодекорации». Ниже — немецкий сценарный текст из того же файла.",
+          "bodyDe": "NEUNTES BILD. DAS UNGEHEUER TULOU UND DAS HUAN-GRAS\n\nDer Berg Kunlun. Lei Xiang und Dou Dou verstecken sich im Gebüsch. Unweit ihres Verstecks liegt ein Hügel mit Gras, das an eine Sonnenblume erinnert. Rings um den Hügel wächst niedriges, leuchtend grünes Gras. Lei Xiang schaut sich vorsichtig um.\n\nLEI XIANG: So viele Kräuter! Tausende! Und alle sind mir unbekannt. Wie soll ich nur herausfinden, welches davon das Huan-Gras ist?\n\nDOU DOU: Dort auf dem Hügel, das ist es.\n\nLEI XIANG (klettert aus dem Gebüsch): Kommst du mit, Dou Dou?\n\nDOU DOU: Keineswegs! Wenn meine Großmutter erfährt, dass ich einen Menschen auf den Berg Kunlun gebracht habe, zieht sie mir die Haut über die Trommel. Ich warte lieber hier.\n\nLEI XIANG: Gut. Ich schaffe es auch allein.\n\nEr geht vorsichtig, immer wieder sich umblickend und lauschend, auf den Hügel zu. Sobald er auf das grüne Gras tritt, sinkt sein Fuß tief ein.\n\nLEI XIANG: Au!\n\nDOU DOU: Was ist dort?\n\nLEI XIANG: Sumpf! Das Huan-Gras ist so nah, und doch komme ich nicht heran. Gleich zieht mich der Morast hinein.\n\nDOU DOU: Lass die Sache sein. Fliegen wir zurück. Der Kopf auf den Schultern ist das Kostbarste.\n\nLEI XIANG: Aber nein! Ich wäre nicht Lei Xiang, wenn ich das Gras nicht doch bekäme. (Er denkt einen Moment nach.) Ich hab's! (Er nimmt den Köcher von der Schulter und betrachtet ihn mit Bedauern.) Ach, schade ... Aber es hilft nichts ...\n\nLei Xiang zerbricht den Köcher in zwei Hälften, bindet sie mit seinem Gürtel an die Füße und versucht, auf das Gras zu treten. Seine Füße stehen nun fest auf dem grünen Boden.\n\nLEI XIANG: Sieh nur, Dou Dou! Jetzt komme ich hin.\n\nLei Xiang geht auf den Hügel und sammelt Huan-Gras. In diesem Moment erscheint unbemerkt neben ihm ein Widder mit vier Hörnern – das ist der gefährliche Tulou. Nachdem Lei Xiang das Gras gepflückt hat, bemerkt er ihn plötzlich. Dou Dou macht beim Anblick des Tulou zuerst Zeichen, Lei Xiang solle fliehen, dann schlägt er in entsetzter Angst die Pfoten vors Gesicht.\n\nLEI XIANG (streichelt ihn freundlich): Na, Lämmchen, bist du gekommen, um etwas Gras zu knabbern?\n\nTULOU: Nein, mein Sohn, ich bin nicht wegen des Grases hier.\n\nTulou reißt sein Maul auf, in dem ungeheuer große Raubtierzähne zu sehen sind. Lei Xiang versucht zurückzuweichen, stürzt jedoch. Tulou rückt auf ihn zu.\n\nTULOU: Jetzt wollen wir einmal probieren, wie du schmeckst.\n\nTulou sperrt sein Maul auf und versucht, Lei Xiang nach dem Kopf zu schnappen.\n\nLEI XIANG: Hast du denn noch nie einen Menschen gesehen? Isst man denn einen Menschen etwa am Kopf?\n\nTULOU (verlegen): Und wie isst man einen Menschen?\n\nLEI XIANG: Natürlich von unten.\n\nTULOU: Sieh an! Man lernt nie aus. Nun gut, dann fangen wir eben unten an.\n\nTulou sperrt sein Maul weiter auf, und Lei Xiang stößt ihm mit Schwung die Beine hinein, an denen noch die hölzernen Köcherhälften befestigt sind. Tulou schnappt mit aller Kraft zu, heult vor Schmerz auf und schüttelt den Kopf. Lei Xiang nutzt die Pause und rennt zum Gebüsch.\n\nTULOU: Verfluchter kleiner Dieb! Beinahe hätte ich mir an ihm alle Zähne ausgebissen! Wenn schon die Beine dieser Menschen so hart sind, was soll man dann erst vom Kopf sagen. Ach, meine Zähnchen, meine armen Zähnchen ...\n\nLEI XIANG (springt auf den Drachen): Schnell, Dou Dou! Fliegen wir!\n\nTULOU (jammert): Meine armen, armen Zähnchen ...\n\nLei Xiang und der Drache eilen davon und lassen den jammernden Tulou auf dem Berg zurück.",
+          "videoRefs": [],
+          "images": [],
+          "promptImage": "Illustrierte Szene wie beschrieben: Kunlun-Berg, Jadebäume, Perlblumen; Figuren Dou Dou & Lei Xiang; dramatisches Licht.",
+          "promptVideo": "Cinematic sequence following German screenplay beat-by-beat; dialogue as voice-over or subtitles.",
+          "futureMedia": []
+        },
+        {
+          "id": "kd-screen-3",
+          "titleRu": "13-й образ: Небесный император и эликсир",
+          "titleDe": "Dreizehntes Bild: Himmelskaiser & Elixier",
+          "bodyRu": "В полной русской версии см. первую часть DOC «Kleine Drachen…» — блоки «Видеодекорации». Ниже — немецкий сценарный текст из того же файла.",
+          "bodyDe": "DREIZEHNTES BILD. DER HIMMELSKAISER UND DAS ELIXIER\n\nDer Berg Kunlun. In der Mitte der Bühne steht ein Brunnen, auf seinem Rand stehen leere Fläschchen aus Jade. Im Gras unweit davon sind die Köpfe von Lei Xiang und Dou Dou zu sehen.\n\nDOU DOU: Da ist der Brunnen. Los, schnell. Bevor Tulou auftaucht.\n\nLei Xiang läuft zum Brunnen, nimmt eines der Fläschchen und schöpft das Zauberwasser. In diesem Moment erscheint ein alter Mann in luftigen Gewändern am Brunnen. Es ist der Himmelskaiser selbst. Beim Anblick des Kaisers versteckt sich Dou Dou in panischer Angst so tief wie möglich im Gras und versucht, für ihn unsichtbar zu werden.\n\nHIMMELSKAISER: Sei gegrüßt, Lei Xiang.\n\nAls Lei Xiang den Kaiser vor sich sieht, wirft er sich ihm zu Füßen.\n\nHIMMELSKAISER: Ich beobachte dein Tun schon lange. Ich habe gesehen, wie du meine treuen Diener – den Wächter des Berges und Tulou – an der Nase herumgeführt hast. Ich gestehe, deine Gewandtheit hat mich erheitert, und ich ließ dich mit den gestohlenen Schätzen des Kunlun entkommen. Aber heute hast du das Maß meiner Geduld überschritten. Man denke nur! Du hast gewagt, das Elixier der Unsterblichkeit zu stehlen, das allein den Göttern bestimmt ist! Hat die Gier deinen Verstand und deine Ehre denn völlig verdunkelt?\n\nLEI XIANG (faltet flehentlich die Hände): O Kaiser! Ich bitte dich, höre mich an! Ich wagte es, das Elixier zu stehlen, um meine Geliebte vor dem Tod zu retten. Ihr Onkel Jin Yu sagte, es sei das einzige Mittel, das sie heilen könne. Bestrafe mich, Kaiser, aber lass Wan Mei nicht sterben. Erlaube mir, ihr das Elixier zu bringen, und ich nehme jede Strafe an, die du über mich verhängst.\n\nHIMMELSKAISER (streicht sich nachdenklich über den Bart): Hm ... Dein Ziel ist edel. Du sagst, du habest dein Leben für deine Geliebte riskiert ... Das gefällt mir. (Er denkt erneut nach.) Nun gut, Lei Xiang. Ich erlaube dir, deiner Geliebten das Elixier zu bringen. Aber merke dir: Wenn jemand außer ihr davon trinkt, wird ihn die härteste Strafe treffen.\n\nLEI XIANG (streckt sich vor den Füßen des Kaisers aus): Ehre dir, großer Kaiser! Ich danke dir für deine Güte und Großmut! Möge deine Seele in Ewigkeit von Freude erfüllt sein!\n\nHIMMELSKAISER: Eile, Lei Xiang. Wenn deine Braut so krank ist, ist jede Verzögerung dem Tod gleich. (Zu Dou Dou.) He, du dort, Dou Dou. Komm schon heraus. Glaubst du, ich sehe dich nicht?\n\nDOU DOU (heulend, fällt vor dem Kaiser nieder): Großer Kaiser! Ich bin schuldig! Schrecklich schuldig! Tu mit mir, was du willst. Nur um eines bitte ich – verrate mich nicht meiner Großmutter. Du weißt doch, wie sie im Zorn ist. Und ich ...\n\nHIMMELSKAISER: Schweig, Dou Dou. Mit dir sprechen wir später. Jetzt bring diesen jungen Mann schnell zu seiner Geliebten.\n\nLEI XIANG (springt auf Dou Dou): Ich danke dir, Kaiser. (Zu Dou Dou.) Vorwärts, Dou Dou! Schone deine Flügel nicht!\n\nDer Drache und Lei Xiang verschwinden. Der Himmelskaiser schüttelt lächelnd den Kopf und blickt ihnen nach.",
+          "videoRefs": [],
+          "images": [],
+          "promptImage": "Illustrierte Szene wie beschrieben: Kunlun-Berg, Jadebäume, Perlblumen; Figuren Dou Dou & Lei Xiang; dramatisches Licht.",
+          "promptVideo": "Cinematic sequence following German screenplay beat-by-beat; dialogue as voice-over or subtitles.",
+          "futureMedia": []
+        },
+        {
+          "id": "kd-screen-4",
+          "titleRu": "Перевод декораций: только картинки / только видео (DE)",
+          "titleDe": "Übersetzte Dekoliste (Bild vs. Video)",
+          "bodyRu": "В полной русской версии см. первую часть DOC «Kleine Drachen…» — блоки «Видеодекорации». Ниже — немецкий сценарный текст из того же файла.",
+          "bodyDe": "Innenraum des Hauses der bösen Tante\n\nStatisches Bild.\n\nInnenraum des Hauses der bösen Tante\n\nVier Ratten laufen herum und verstecken sich.\n\nInnenraum des Hauses der Fee\n\nEin Haus mit kleinen leuchtenden Lichtpunkten, wie Glühwürmchen.\n\nDrachenkind-Wald\n\nDrachenkind-Wald A\n\nStatisches Bild mit sich bewegenden Blättern.\n\nRechts ein hoher Steinhaufen\n\n(darunter ist es, als ob sich das Drachenkind befindet).\n\nDrachenkind-Wald A\n\nDer Steinhaufen hat sich ein wenig verschoben. Ein kleines Stück ist abgerutscht.\n\nStatisches Bild mit sich bewegenden Blättern.\n\nRechts ein hoher Steinhaufen\n\n(darunter das Drachenkind).\n\nDrachenkind-Wald A\n\nDer Steinhaufen rutscht zusammen und liegt am Boden.\n\nStatisches Bild mit sich bewegenden Blättern.\n\nRechts ein hoher Steinhaufen\n\n(darunter das Drachenkind).\n\nDrachenkind-Wald B\n\nStatisches Bild mit sich bewegenden Blättern.\n\nRechts liegt ein Steinhaufen.\n\nWald – für das Treffen von Lei Xiang und der Fee mit Pflaumenblüten\n\nBild. Пробегающий Олень\n\nGarten vor dem Haus mit einem Teich\n\nchinesische Azaleen\n\nVielleicht kann sich etwas in der Luft drehen. Sogar Blumen.\n\nFeuerwerk!\n\nGarten vor dem Haus mit einem Teich\n\nchinesische Azaleen\n\nKunlun-Berg\n\nBaum mit einer magischen Schatan-Birne\n\nKunlun-Berg. Überall hier gibt es wundersame Blumen und Bäume, leuchtende Schmetterlinge und Blumen. Mit einem Wort: ein Paradies auf Erden. Die Bäume hier sind aus Jade und Jaspis. Und die Blumen – perlenartige Blumen!\n\nStatisches Bild.\n\nWächter des Berges – ein Tiger mit neun Menschenköpfen, Kaimingshou\n\nEr bewegt sich und stellt Fragen.\n\nKöpfe von allen Seiten.\n\nAber etwas komisch.\n\nSumpf. Ein kleiner Hügel mit Gras, das einer Sonnenblume ähnelt. Rund um den Hügel wächst leuchtend grünes, niedriges Gras – hier gibt es Gräser! Tausende! Und große Blumen auf dem Boden zusammen mit Huang-Gras.\n\nMonster-Widder mit vier Hörnern – das ist der gefährliche Tulou\n\nEr kommt näher. Er spricht.\n\nEr will fressen.\n\nEr würgt an den Pfeilen. Sie ragen ihm aus dem Maul.\n\nEr hüpft komisch davon.\n\nZaubergärten des Himmelskaisers\n\nBild https://www.youtube.com/watch?v=1gr011_-oXw Anfang\n\nDer Himmelskaiser spricht.\n\nFlüge des Drachenkinds\n\nEs ist violett und lang, auf ihm sitzt Lei Xiang in Gelb.\n\nEinfach schöne Flugaufnahmen, und manchmal sind sie im Bild.\n\nFlug zum Berg. China\n\nFlug zum Berg. China\n\nFlug zum Berg. China\n\nRückflug\n\nRückflug\n\nRückflug",
+          "videoRefs": [
+            "https://www.youtube.com/watch?v=1gr011_-oXw"
+          ],
+          "images": [],
+          "promptImage": "Illustrierte Szene wie beschrieben: Kunlun-Berg, Jadebäume, Perlblumen; Figuren Dou Dou & Lei Xiang; dramatisches Licht.",
+          "promptVideo": "Cinematic sequence following German screenplay beat-by-beat; dialogue as voice-over or subtitles.",
+          "futureMedia": []
+        }
+      ]
+    },
+    {
+      "id": "video-kartinki",
+      "titleRu": "Файл «video kartinki referenzen»",
+      "titleDe": "Datei „video kartinki referenzen“",
+      "blocks": [
+        {
+          "id": "vid-ref-1",
+          "titleRu": "Подборка видео #1",
+          "titleDe": "Video-Link #1",
+          "bodyRu": "https://www.youtube.com/watch?v=44wmlsyQ3-M&list=RD44wmlsyQ3-M&start_radio=1",
+          "bodyDe": "https://www.youtube.com/watch?v=44wmlsyQ3-M&list=RD44wmlsyQ3-M&start_radio=1",
+          "videoRefs": [
+            "https://www.youtube.com/watch?v=44wmlsyQ3-M&list=RD44wmlsyQ3-M&start_radio=1"
+          ],
+          "images": [],
+          "promptImage": "Стоп-кадр стиля из ролика: https://www.youtube.com/watch?v=44wmlsyQ3-M&list=RD44wmlsyQ3-M&start_radio=1",
+          "promptVideo": "Разбор монтажа и темпа по ссылке: https://www.youtube.com/watch?v=44wmlsyQ3-M&list=RD44wmlsyQ3-M&start_radio=1",
+          "futureMedia": []
+        },
+        {
+          "id": "vid-ref-2",
+          "titleRu": "Подборка видео #2",
+          "titleDe": "Video-Link #2",
+          "bodyRu": "https://www.youtube.com/watch?v=xZNOFEtr_qQ&list=RDxZNOFEtr_qQ&start_radio=1",
+          "bodyDe": "https://www.youtube.com/watch?v=xZNOFEtr_qQ&list=RDxZNOFEtr_qQ&start_radio=1",
+          "videoRefs": [
+            "https://www.youtube.com/watch?v=xZNOFEtr_qQ&list=RDxZNOFEtr_qQ&start_radio=1"
+          ],
+          "images": [],
+          "promptImage": "Стоп-кадр стиля из ролика: https://www.youtube.com/watch?v=xZNOFEtr_qQ&list=RDxZNOFEtr_qQ&start_radio=1",
+          "promptVideo": "Разбор монтажа и темпа по ссылке: https://www.youtube.com/watch?v=xZNOFEtr_qQ&list=RDxZNOFEtr_qQ&start_radio=1",
+          "futureMedia": []
+        },
+        {
+          "id": "vid-ref-3",
+          "titleRu": "Подборка видео #3",
+          "titleDe": "Video-Link #3",
+          "bodyRu": "https://www.youtube.com/watch?v=n96jR4yaY1g&list=RDn96jR4yaY1g&start_radio=1",
+          "bodyDe": "https://www.youtube.com/watch?v=n96jR4yaY1g&list=RDn96jR4yaY1g&start_radio=1",
+          "videoRefs": [
+            "https://www.youtube.com/watch?v=n96jR4yaY1g&list=RDn96jR4yaY1g&start_radio=1"
+          ],
+          "images": [],
+          "promptImage": "Стоп-кадр стиля из ролика: https://www.youtube.com/watch?v=n96jR4yaY1g&list=RDn96jR4yaY1g&start_radio=1",
+          "promptVideo": "Разбор монтажа и темпа по ссылке: https://www.youtube.com/watch?v=n96jR4yaY1g&list=RDn96jR4yaY1g&start_radio=1",
+          "futureMedia": []
+        },
+        {
+          "id": "vid-ref-4",
+          "titleRu": "Подборка видео #4",
+          "titleDe": "Video-Link #4",
+          "bodyRu": "https://www.youtube.com/watch?v=KY86qAr_Gz0",
+          "bodyDe": "https://www.youtube.com/watch?v=KY86qAr_Gz0",
+          "videoRefs": [
+            "https://www.youtube.com/watch?v=KY86qAr_Gz0"
+          ],
+          "images": [],
+          "promptImage": "Стоп-кадр стиля из ролика: https://www.youtube.com/watch?v=KY86qAr_Gz0",
+          "promptVideo": "Разбор монтажа и темпа по ссылке: https://www.youtube.com/watch?v=KY86qAr_Gz0",
+          "futureMedia": []
+        },
+        {
+          "id": "vid-ref-5",
+          "titleRu": "Подборка видео #5",
+          "titleDe": "Video-Link #5",
+          "bodyRu": "https://www.youtube.com/watch?v=AbXixQSaW3Q&list=RDAbXixQSaW3Q&start_radio=1",
+          "bodyDe": "https://www.youtube.com/watch?v=AbXixQSaW3Q&list=RDAbXixQSaW3Q&start_radio=1",
+          "videoRefs": [
+            "https://www.youtube.com/watch?v=AbXixQSaW3Q&list=RDAbXixQSaW3Q&start_radio=1"
+          ],
+          "images": [],
+          "promptImage": "Стоп-кадр стиля из ролика: https://www.youtube.com/watch?v=AbXixQSaW3Q&list=RDAbXixQSaW3Q&start_radio=1",
+          "promptVideo": "Разбор монтажа и темпа по ссылке: https://www.youtube.com/watch?v=AbXixQSaW3Q&list=RDAbXixQSaW3Q&start_radio=1",
+          "futureMedia": []
+        },
+        {
+          "id": "vid-ref-6",
+          "titleRu": "Подборка видео #6",
+          "titleDe": "Video-Link #6",
+          "bodyRu": "https://www.youtube.com/watch?v=T1fM9Mfxc3U&list=RDT1fM9Mfxc3U&start_radio=1",
+          "bodyDe": "https://www.youtube.com/watch?v=T1fM9Mfxc3U&list=RDT1fM9Mfxc3U&start_radio=1",
+          "videoRefs": [
+            "https://www.youtube.com/watch?v=T1fM9Mfxc3U&list=RDT1fM9Mfxc3U&start_radio=1"
+          ],
+          "images": [],
+          "promptImage": "Стоп-кадр стиля из ролика: https://www.youtube.com/watch?v=T1fM9Mfxc3U&list=RDT1fM9Mfxc3U&start_radio=1",
+          "promptVideo": "Разбор монтажа и темпа по ссылке: https://www.youtube.com/watch?v=T1fM9Mfxc3U&list=RDT1fM9Mfxc3U&start_radio=1",
+          "futureMedia": []
+        },
+        {
+          "id": "vid-ref-7",
+          "titleRu": "Подборка видео #7",
+          "titleDe": "Video-Link #7",
+          "bodyRu": "https://www.youtube.com/watch?v=RULBPfCJr8c",
+          "bodyDe": "https://www.youtube.com/watch?v=RULBPfCJr8c",
+          "videoRefs": [
+            "https://www.youtube.com/watch?v=RULBPfCJr8c"
+          ],
+          "images": [],
+          "promptImage": "Стоп-кадр стиля из ролика: https://www.youtube.com/watch?v=RULBPfCJr8c",
+          "promptVideo": "Разбор монтажа и темпа по ссылке: https://www.youtube.com/watch?v=RULBPfCJr8c",
+          "futureMedia": []
+        },
+        {
+          "id": "vid-ref-8",
+          "titleRu": "Подборка видео #8",
+          "titleDe": "Video-Link #8",
+          "bodyRu": "https://www.youtube.com/watch?v=O9tJEtvXFbA",
+          "bodyDe": "https://www.youtube.com/watch?v=O9tJEtvXFbA",
+          "videoRefs": [
+            "https://www.youtube.com/watch?v=O9tJEtvXFbA"
+          ],
+          "images": [],
+          "promptImage": "Стоп-кадр стиля из ролика: https://www.youtube.com/watch?v=O9tJEtvXFbA",
+          "promptVideo": "Разбор монтажа и темпа по ссылке: https://www.youtube.com/watch?v=O9tJEtvXFbA",
+          "futureMedia": []
+        },
+        {
+          "id": "vid-ref-9",
+          "titleRu": "Подборка видео #9",
+          "titleDe": "Video-Link #9",
+          "bodyRu": "https://www.youtube.com/watch?v=BmgDdVtvDVs",
+          "bodyDe": "https://www.youtube.com/watch?v=BmgDdVtvDVs",
+          "videoRefs": [
+            "https://www.youtube.com/watch?v=BmgDdVtvDVs"
+          ],
+          "images": [],
+          "promptImage": "Стоп-кадр стиля из ролика: https://www.youtube.com/watch?v=BmgDdVtvDVs",
+          "promptVideo": "Разбор монтажа и темпа по ссылке: https://www.youtube.com/watch?v=BmgDdVtvDVs",
+          "futureMedia": []
+        },
+        {
+          "id": "vid-ref-10",
+          "titleRu": "Подборка видео #10",
+          "titleDe": "Video-Link #10",
+          "bodyRu": "https://www.youtube.com/watch?v=ZDOPuWCosNE",
+          "bodyDe": "https://www.youtube.com/watch?v=ZDOPuWCosNE",
+          "videoRefs": [
+            "https://www.youtube.com/watch?v=ZDOPuWCosNE"
+          ],
+          "images": [],
+          "promptImage": "Стоп-кадр стиля из ролика: https://www.youtube.com/watch?v=ZDOPuWCosNE",
+          "promptVideo": "Разбор монтажа и темпа по ссылке: https://www.youtube.com/watch?v=ZDOPuWCosNE",
+          "futureMedia": []
+        },
+        {
+          "id": "vid-ref-11",
+          "titleRu": "Подборка видео #11",
+          "titleDe": "Video-Link #11",
+          "bodyRu": "https://www.youtube.com/watch?v=4ODfkVQY-1U",
+          "bodyDe": "https://www.youtube.com/watch?v=4ODfkVQY-1U",
+          "videoRefs": [
+            "https://www.youtube.com/watch?v=4ODfkVQY-1U"
+          ],
+          "images": [],
+          "promptImage": "Стоп-кадр стиля из ролика: https://www.youtube.com/watch?v=4ODfkVQY-1U",
+          "promptVideo": "Разбор монтажа и темпа по ссылке: https://www.youtube.com/watch?v=4ODfkVQY-1U",
+          "futureMedia": []
+        }
+      ]
+    }
+  ]
+}

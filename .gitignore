@@ -1,0 +1,15 @@
+node_modules/
+.vercel/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+
+# Local server PID from start.bat
+.dou-http.pid
+
+# MS Office lock files
+~$*

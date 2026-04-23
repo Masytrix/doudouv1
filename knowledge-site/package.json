@@ -1,0 +1,10 @@
+{
+  "name": "dou-knowledge-manager",
+  "private": true,
+  "description": "Static Dou Dou Knowledge Manager (deploy to Vercel)",
+  "scripts": {
+    "vercel-build": "exit 0",
+    "deploy": "npx vercel@latest deploy --prod --yes",
+    "deploy:preview": "npx vercel@latest deploy --yes"
+  }
+}

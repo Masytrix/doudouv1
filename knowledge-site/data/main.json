@@ -1,0 +1,196 @@
+{
+  "titleRu": "Главная — Dou Dou",
+  "titleDe": "MAIN — Kleiner Drache Dou Dou",
+  "headingDe": "Kleiner Drache Dou Dou — Videodekorationen und Referenzen",
+  "subheadingDe": "Videodekorationen",
+  "flightIntroDe": "Flüge des Drachen — Er ist violett, lang, auf ihm in Gelb Lei Xian. Einfach Schönheiten im Flug und manchmal sind sie im Bild.",
+  "decorationRows": [
+    {
+      "id": "vd-1",
+      "nr": "1",
+      "sceneDe": "Inneres des Hauses der bösen Tante",
+      "descDe": "Stabiles Bild",
+      "typ": "Bild",
+      "media": ["media/docx/image_01.png"]
+    },
+    {
+      "id": "vd-1b",
+      "nr": "1",
+      "sceneDe": "Inneres des Hauses der bösen Tante",
+      "descDe": "4 Ratten laufen herum und verstecken sich",
+      "typ": "Video",
+      "media": []
+    },
+    {
+      "id": "vd-2",
+      "nr": "2",
+      "sceneDe": "Inneres des Hauses der FEE",
+      "descDe": "Haus mit kleinen leuchtenden Lichtern.\nWie Glühwürmchen",
+      "typ": "Bild",
+      "media": ["media/docx/image_02.png"]
+    },
+    {
+      "id": "vd-3",
+      "nr": "3",
+      "sceneDe": "Wald des Drachen A",
+      "descDe": "Stabil mit sich bewegenden Blättern.\nRechts hoher Felsen\n(Darunter wie ein Drache)",
+      "typ": "Bild",
+      "media": ["media/docx/image_03.png"]
+    },
+    {
+      "id": "vd-4",
+      "nr": "4",
+      "sceneDe": "Wald des Drachen A",
+      "descDe": "Felsen hat sich leicht bewegt.\nLeicht abgebröckelt.\nRechts hoher Felsen\n(Darunter der Drache)",
+      "typ": "Video",
+      "media": []
+    },
+    {
+      "id": "vd-5",
+      "nr": "5",
+      "sceneDe": "Wald des Drachen A",
+      "descDe": "Felsen bröckelt ab und liegt.\nRechts hoher Felsen\n(Darunter der Drache)",
+      "typ": "Video",
+      "media": []
+    },
+    {
+      "id": "vd-6",
+      "nr": "6",
+      "sceneDe": "Wald des Drachen B",
+      "descDe": "Stabil mit sich bewegenden Blättern.\nRechts Felsen liegen",
+      "typ": "Bild",
+      "media": ["media/docx/image_04.png"]
+    },
+    {
+      "id": "vd-7",
+      "nr": "7",
+      "sceneDe": "Wald — Begegnung Lei Xian und Fee mit Pflaumenblüten",
+      "descDe": "",
+      "typ": "Bild",
+      "media": ["media/docx/image_05.png"]
+    },
+    {
+      "id": "vd-7a",
+      "nr": "7A",
+      "sceneDe": "Vorbeilaufender Hirsch\nDavonfliegender Fasan",
+      "descDe": "",
+      "typ": "Bild",
+      "media": ["media/docx/image_06.png"]
+    },
+    {
+      "id": "vd-8",
+      "nr": "8",
+      "sceneDe": "Garten vor dem Haus mit Teich\nChinesische Azaleen",
+      "descDe": "Vielleicht kreist etwas in der Luft.\nSogar Blüten",
+      "typ": "Bild",
+      "media": ["media/docx/image_07.png"]
+    },
+    {
+      "id": "vd-8b",
+      "nr": "8",
+      "sceneDe": "Salut!\nGarten vor dem Haus mit Teich\nChinesische Azaleen",
+      "descDe": "",
+      "typ": "Video",
+      "media": []
+    },
+    {
+      "id": "vd-9",
+      "nr": "9",
+      "sceneDe": "Baum mit der magischen Shatan-Birne",
+      "descDe": "Berg Kunlun. Überall wundersame Blumen und Bäume, leuchtende Schmetterlinge.\nEin Paradies auf Erden.\nBäume aus Jade und Jaspis.\nBlumen — Perlenblumen!",
+      "typ": "Stabiles Bild",
+      "media": ["media/docx/image_08.png"]
+    },
+    {
+      "id": "vd-10",
+      "nr": "10",
+      "sceneDe": "Wächter des Berges — Tiger mit neun Menschenköpfen Kaiminshou",
+      "descDe": "Er bewegt sich und stellt Fragen.\nKöpfe von allen Seiten.\nAber halb-komisch",
+      "typ": "Video",
+      "media": []
+    },
+    {
+      "id": "vd-11",
+      "nr": "11",
+      "sceneDe": "Sumpf. Hügel mit Gras, ähnlich einer Sonnenblume.\nLeuchtend grünes niedriges Gras.\nKräuter! Tausende!\nGroße Blumen mit Huan-Gras",
+      "descDe": "",
+      "typ": "Bild",
+      "media": ["media/docx/image_09.png"]
+    },
+    {
+      "id": "vd-12",
+      "nr": "12",
+      "sceneDe": "Ungeheuer — Widder mit vier Hörnern — der gefährliche Tulou",
+      "descDe": "Nähert sich. Spricht.\nWill fressen.\nVerschluckt sich an Pfeilen.\nSie ragen aus dem Maul.",
+      "typ": "Video",
+      "media": []
+    },
+    {
+      "id": "vd-13",
+      "nr": "13",
+      "sceneDe": "Magische Gärten des Himmelskaisers (Ref: YouTube)",
+      "descDe": "",
+      "typ": "Bild",
+      "refUrl": "https://www.youtube.com/watch?v=1gr011_-oXw",
+      "media": ["media/docx/image_10.png"]
+    },
+    {
+      "id": "vd-14",
+      "nr": "14",
+      "sceneDe": "Himmelskaiser spricht.",
+      "descDe": "",
+      "typ": "Video",
+      "media": []
+    }
+  ],
+  "flightRows": [
+    {
+      "id": "fl-15",
+      "nr": "15",
+      "sceneDe": "Flug zum Berg. China",
+      "descDe": "",
+      "typ": "Video",
+      "media": []
+    },
+    {
+      "id": "fl-16",
+      "nr": "16",
+      "sceneDe": "Flug zum Berg. China",
+      "descDe": "",
+      "typ": "Video",
+      "media": []
+    },
+    {
+      "id": "fl-17",
+      "nr": "17",
+      "sceneDe": "Flug zum Berg. China",
+      "descDe": "",
+      "typ": "Video",
+      "media": []
+    },
+    {
+      "id": "fl-18",
+      "nr": "18",
+      "sceneDe": "Rückflug",
+      "descDe": "",
+      "typ": "Video",
+      "media": []
+    },
+    {
+      "id": "fl-19",
+      "nr": "19",
+      "sceneDe": "Rückflug",
+      "descDe": "",
+      "typ": "Video",
+      "media": []
+    },
+    {
+      "id": "fl-20",
+      "nr": "20",
+      "sceneDe": "Rückflug",
+      "descDe": "",
+      "typ": "Video",
+      "media": []
+    }
+  ]
+}
